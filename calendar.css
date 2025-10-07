@@ -1,0 +1,59 @@
+ul {
+  padding: 0;
+}
+
+li {
+  list-style-type: none;
+}
+
+#calendar {
+  width: 700px;
+  border: 1px solid #000;
+  display: none;
+}
+
+.main {
+  width: 1200px;
+  margin: auto;
+}
+
+.button {
+  width: 49%;
+  box-sizing: border-box;
+}
+
+#month {
+  text-align: center;
+  font-weight: bold;
+  padding: 5px;
+}
+
+#week {
+  width: 100%;
+  display: flex;
+}
+#week li {
+  color: gray;
+  font-weight: bold;
+}
+
+#dates {
+  display: flex;
+  flex-wrap: wrap;
+}
+#dates .today {
+  background-color: lightgray;
+}
+
+li {
+  width: 14.2857142857%;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 5px;
+}
+
+.inactive {
+  color: grey;
+}
+
+/*# sourceMappingURL=calendar.css.map */
